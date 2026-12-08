@@ -4,9 +4,9 @@ FROM node:26.12.1-alpine AS build
 # with EEXIST. Install pnpm directly at the packageManager version in
 # package.json instead of going through corepack's shim dance.
 RUN --mount=type=secret,id=packages-npmrc,target=/run/secrets/packages-npmrc,required=false \
-    NPM_CONFIG_USERCONFIG=/run/secrets/packages-npmrc npm install -g pnpm@9.15.4
+    NPM_CONFIG_USERCONFIG=/run/secrets/packages-npmrc npm install -g pnpm@12.18.0
 WORKDIR /app
-COPY package.json pnpm-lock.yaml ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN --mount=type=secret,id=github_token \
     --mount=type=secret,id=packages-npmrc,target=/run/secrets/packages-npmrc,required=false \
     NODE_AUTH_TOKEN="$(cat /run/secrets/github_token 2>/dev/null || true)" \
