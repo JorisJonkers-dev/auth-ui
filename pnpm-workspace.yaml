@@ -6,6 +6,10 @@ minimumReleaseAge: 10080
 minimumReleaseAgeExcludePrune: true
 # Refuse a release whose publishing trust evidence is weaker than an earlier release's.
 trustPolicy: no-downgrade
+# Old releases published before their packages added provenance; locked here on purpose.
+trustPolicyExclude:
+  - semver@6.3.1
+  - ua-parser-js@1.0.41
 # Run package scripts through pnpm's cross-platform shell.
 shellEmulator: true
 
