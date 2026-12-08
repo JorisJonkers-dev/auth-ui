@@ -1,13 +1,13 @@
 # A week's release age (renovate-config: Release Age And Vulnerability Fixes). Renovate reads it, and
 # adds a vulnerability fix to minimumReleaseAgeExclude so the fix installs at once.
 minimumReleaseAge: 10080
-# The estate's own packages skip the release age, as in renovate-config, so a first-party
-# release reaches its consumers at once.
-minimumReleaseAgeExclude:
-  - "@jorisjonkers-dev/*"
 # Drop a minimumReleaseAgeExclude entry once its version is old enough, so the exclusions Renovate
 # adds for vulnerability fixes do not pile up.
 minimumReleaseAgeExcludePrune: true
+# The estate's own packages skip the release age, as in renovate-config, so a first-party
+# release reaches its consumers at once.
+minimumReleaseAgeExclude:
+  - '@jorisjonkers-dev/*'
 # Refuse a release whose publishing trust evidence is weaker than an earlier release's.
 trustPolicy: no-downgrade
 # Old releases published before their packages added provenance; locked here on purpose.
