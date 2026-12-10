@@ -19,15 +19,12 @@ jobs:
   publish-image:
     uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@v1
     with:
-      require-package-proxy: true
       # Restored: adopting the shared publish flow dropped the inline
       # build-push-action's platforms value, so this fell back to the
       # workflow's linux/amd64 default and the arm64 nodes could not pull.
       platforms: linux/amd64,linux/arm64
       image-name: auth-ui
       version: ${{ github.ref_name }}
-    secrets:
-      PACKAGES_PROXY_TOKEN: ${{ secrets.PACKAGES_PROXY_TOKEN }}
     permissions:
       contents: read
       packages: write
