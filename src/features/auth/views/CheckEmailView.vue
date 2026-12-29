@@ -47,8 +47,8 @@ async function onResend(): Promise<void> {
 
       <p class="text-sm text-[var(--color-text-muted)]">
         We've sent a confirmation link to
-        <span class="font-mono text-accent-light">{{ email }}</span
-        >. Click the link to activate your account.
+        <span class="font-mono text-accent-light">{{ email }}</span>. Click the link to activate
+        your account.
       </p>
 
       <p
