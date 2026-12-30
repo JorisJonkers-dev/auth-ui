@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.4](https://github.com/JorisJonkers-dev/auth-ui/compare/v0.7.3...v0.7.4) (2026-12-30)
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#79](https://github.com/JorisJonkers-dev/auth-ui/issues/79)) ([bf4858e](https://github.com/JorisJonkers-dev/auth-ui/commit/bf4858e534a77ba9415732e916f7d7345ef417c9))
+* **deps:** update minor and patch dependencies ([#78](https://github.com/JorisJonkers-dev/auth-ui/issues/78)) ([8a28499](https://github.com/JorisJonkers-dev/auth-ui/commit/8a284991751d13da55813e7d7914ff94f9483921))
+
 ## [0.7.3](https://github.com/JorisJonkers-dev/auth-ui/compare/v0.7.2...v0.7.3) (2026-11-19)
 
 
